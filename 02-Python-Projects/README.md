@@ -1,19 +1,18 @@
 # Python Projects
 
-This section contains practical Python applications developed to apply programming concepts to everyday problems.
+Practical Python scripts applying core programming fundamentals to everyday automation and calculation tasks.
 
-## Projects
+## Projects Included
 
 ### 1. Automated File Sorter
-A Python utility designed to organise files in a directory based on file types.
-
-**Concepts:** Python automation, file handling and directory organisation.
+- **Notebook:** [`Automated_File_Sorter.ipynb`](./Automated_File_Sorter.ipynb)
+- **Overview:** Automates local directory organization by inspecting file extensions, creating destination folders if missing, and routing files into their matching folders.
+- **Concepts Used:** File handling, directory traversal, string matching, and conditional automation.
 
 ### 2. BMI Calculator
-A Python application that calculates Body Mass Index using height and weight inputs.
-
-**Concepts:** Variables, user input, arithmetic operations and conditional logic.
+- **Notebook:** [`BMI_Calculator.ipynb`](./BMI_Calculator.ipynb)
+- **Overview:** Accepts user height and weight inputs, calculates Body Mass Index, and classifies the result into standard BMI ranges.
+- **Concepts Used:** User input handling, type conversion, arithmetic formulas, and `if`/`elif`/`else` logic.
 
 ## Objective
-
-To apply Python fundamentals to small, practical programming problems.
+Translate core Python syntax into working, reusable mini-applications that solve concrete problems.
