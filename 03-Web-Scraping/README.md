@@ -1,37 +1,31 @@
 # Web Scraping with Python
 
-This section demonstrates practical web scraping techniques using Python to extract structured information from webpages.
+Practical web scraping notebooks demonstrating how to fetch live webpages, parse HTML structures, and convert unstructured table markup into analysis-ready CSV datasets.
 
-## Technologies Used
+## Folder Contents
 
-- Python
-- Requests
-- BeautifulSoup
-- Pandas
-- Jupyter Notebook
+| File | Description |
+| :--- | :--- |
+| [`01_BeautifulSoup_and_Requests.ipynb`](./01_BeautifulSoup_and_Requests.ipynb) | Sending HTTP GET requests and inspecting parsed HTML trees |
+| [`02_Find_and_Find_All.ipynb`](./02_Find_and_Find_All.ipynb) | Targeting specific HTML tags, classes, and attributes with `find()` and `find_all()` |
+| [`03_Indian_Companies_Web_Scraping.ipynb`](./03_Indian_Companies_Web_Scraping.ipynb) | End-to-end scraping pipeline extracting Wikipedia's largest Indian companies table |
+| [`data/Companies.csv`](./data/Companies.csv) | Clean tabular dataset exported from the scraping pipeline |
 
-## Topics Covered
+---
 
-- Sending HTTP Requests
-- Parsing HTML with BeautifulSoup
-- Locating HTML Tables
-- Using `find()` and `find_all()`
-- Extracting Table Headers and Rows
-- Creating Pandas DataFrames
-- Exporting Extracted Data to CSV
+## Featured Project: Indian Companies Web Scraping
 
-## Project: Indian Companies Web Scraping
+- **Notebook:** [`03_Indian_Companies_Web_Scraping.ipynb`](./03_Indian_Companies_Web_Scraping.ipynb)
+- **Source:** *List of largest companies in India* — Wikipedia
+- **Output:** [`data/Companies.csv`](./data/Companies.csv)
 
-**Notebook:** `Indian_Companies_Web_Scraping.ipynb`
+### Pipeline Overview
+1. Sends an HTTP request to Wikipedia using `requests` and parses the HTML response with `BeautifulSoup`.
+2. Locates the target corporate rankings table and extracts column headers (`<th>`) and row records (`<tr>` / `<td>`).
+3. Cleans whitespace and structures the extracted records into a `pandas` DataFrame.
+4. Exports the final dataset to CSV for downstream exploratory data analysis and BI visualization.
 
-**Source:** [List of largest companies in India – Wikipedia](https://en.wikipedia.org/wiki/List_of_largest_companies_in_India)
-
-### Project Overview
-
-A web scraping implementation that extracts company information from a table on Wikipedia and converts it into a structured Pandas DataFrame.
-
-### Information Extracted
-
+### Fields Extracted
 - Company Rank
 - Company Name
 - Industry
@@ -41,16 +35,5 @@ A web scraping implementation that extracts company information from a table on 
 - Headquarters
 - State-controlled Status
 
-### Output
-
-The extracted information is exported into a CSV file for further analysis.
-
-**Output file:** `data/Companies.csv`
-
-## Learning Outcomes
-
-- Understanding webpage structure and HTML tables.
-- Extracting structured information using BeautifulSoup.
-- Working with HTTP requests.
-- Transforming scraped information into tabular data using Pandas.
-- Exporting data into CSV format.
+## Technologies Used
+- **Python** · **Requests** · **BeautifulSoup** · **Pandas** · **Jupyter Notebook**
